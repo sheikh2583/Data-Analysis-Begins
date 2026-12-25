@@ -54,4 +54,4 @@ Built with Python, pandas, scikit-learn, Matplotlib and Seaborn.
 
 ## Authors
 
-[@sheikh2583](https://github.com/sheikh2583) and [@sssatty](https://github.com/sssatty)
+[@sssatty](https://github.com/sssatty) and [@sheikh2583](https://github.com/sheikh2583). Forked from [sssatty/perf-classifier](https://github.com/sssatty/perf-classifier).
